@@ -1,0 +1,6 @@
+# 忽略 .DS_Store 文件
+Data/.DS_Store
+# 忽略 Jupyter Notebook 的输出文件夹
+.ipynb_checkpoints/
+# 忽略某些文件夹
+venv/
